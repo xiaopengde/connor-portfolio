@@ -825,7 +825,7 @@ video {
 .section-cover > p {
   justify-self: end;
   color: var(--rose);
-  font-size: 12px;
+  font-size: 13px;
   font-weight: 800;
   letter-spacing: 0.13em;
   text-transform: uppercase;
@@ -859,7 +859,7 @@ video {
 .demo-heading > p {
   margin-bottom: 15px;
   color: var(--wine-600);
-  font-size: 12px;
+  font-size: 14px;
   font-weight: 800;
   letter-spacing: 0.13em;
   text-transform: uppercase;
@@ -877,7 +877,7 @@ video {
   display: block;
   margin-top: 14px;
   color: var(--muted);
-  font-size: 13px;
+  font-size: 15px;
   font-weight: 700;
   letter-spacing: 0.05em;
 }
@@ -908,8 +908,8 @@ video {
 
 .murmur-advantages li {
   display: grid;
-  gap: 4px;
-  padding: 14px 16px;
+  gap: 6px;
+  padding: 16px 18px;
 }
 
 .murmur-advantages li:nth-child(odd) {
@@ -923,14 +923,14 @@ video {
 
 .murmur-advantages strong {
   color: var(--wine-600);
-  font-size: 12px;
+  font-size: 14px;
   letter-spacing: 0.045em;
 }
 
 .murmur-advantages span {
   color: var(--muted);
-  font-size: 12px;
-  line-height: 1.55;
+  font-size: 14px;
+  line-height: 1.6;
 }
 
 .notes-copy > p:not(.lead) {
@@ -956,50 +956,18 @@ video {
   margin-top: 34px;
 }
 
-.murmur-support > p {
+.murmur-support strong {
+  display: block;
+  margin-bottom: 5px;
+  color: var(--wine-600);
+  font-size: 14px;
+  letter-spacing: 0.04em;
+}
+
+.murmur-support p {
   max-width: 820px;
   color: var(--muted);
-  font-size: 14px;
-}
-
-.murmur-facts {
-  display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  margin-top: 38px;
-  border-top: 1px solid var(--line);
-  border-bottom: 1px solid var(--line);
-}
-
-.murmur-facts div {
-  display: grid;
-  gap: 6px;
-  min-height: 106px;
-  padding: 20px clamp(16px, 2vw, 28px);
-  align-content: center;
-  border-right: 1px solid var(--line);
-}
-
-.murmur-facts div:first-child {
-  padding-left: 0;
-}
-
-.murmur-facts div:last-child {
-  padding-right: 0;
-  border-right: 0;
-}
-
-.murmur-facts dt {
-  color: var(--wine-600);
-  font-size: 12px;
-  font-weight: 800;
-  letter-spacing: 0.08em;
-}
-
-.murmur-facts dd {
-  color: var(--ink-soft);
-  font-family: var(--serif);
-  font-size: clamp(15px, 1.4vw, 18px);
-  line-height: 1.45;
+  font-size: 15px;
 }
 
 .video-shell {
@@ -1021,7 +989,7 @@ video {
   gap: 10px;
   padding: 12px 5px 3px;
   color: rgba(251, 248, 242, 0.68);
-  font-size: 12px;
+  font-size: 14px;
   line-height: 1.55;
 }
 
@@ -1800,18 +1768,6 @@ video {
     align-items: start;
   }
 
-  .murmur-facts {
-    grid-template-columns: 1fr 1fr;
-  }
-
-  .murmur-facts div:nth-child(2) {
-    border-right: 0;
-  }
-
-  .murmur-facts div:nth-child(-n + 2) {
-    border-bottom: 1px solid var(--line);
-  }
-
   .notes-copy {
     padding: 24px 0 0;
     border-top: 1px solid var(--wine-600);
@@ -1905,10 +1861,6 @@ video {
     text-align: right;
   }
 
-  .murmur-facts {
-    grid-template-columns: 1fr;
-  }
-
   .murmur-advantages {
     grid-template-columns: 1fr;
   }
@@ -1921,19 +1873,6 @@ video {
   }
 
   .murmur-advantages li:last-child {
-    border-bottom: 0;
-  }
-
-  .murmur-facts div,
-  .murmur-facts div:first-child,
-  .murmur-facts div:last-child {
-    min-height: 88px;
-    padding: 16px 0;
-    border-right: 0;
-    border-bottom: 1px solid var(--line);
-  }
-
-  .murmur-facts div:last-child {
     border-bottom: 0;
   }
 
