@@ -518,7 +518,6 @@ video {
 
 .experience-meta time,
 .experience-meta span,
-.experience-role > p,
 .experience-role > span {
   font-size: 12px;
 }
@@ -539,9 +538,9 @@ video {
 
 .experience-role > p {
   color: var(--wine-700);
+  font-size: clamp(15px, 1.25vw, 18px);
   font-weight: 800;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
+  letter-spacing: 0.045em;
 }
 
 .experience-role h3 {
@@ -586,39 +585,19 @@ video {
   border-top: 3px solid var(--wine-700);
 }
 
-.experience-item.is-featured {
-  margin-top: 1px;
-  padding-inline: clamp(24px, 4vw, 54px);
-  border-bottom: 0;
-  background: var(--wine-900);
-  color: var(--paper-light);
-}
-
-.experience-item.is-featured .experience-meta time,
-.experience-item.is-featured .experience-role > span,
-.experience-item.is-featured .experience-detail > p {
-  color: rgba(251, 248, 242, 0.7);
-}
-
-.experience-item.is-featured .experience-meta span,
-.experience-item.is-featured .experience-role > p {
-  border-color: var(--rose);
-  color: var(--rose);
-}
-
 .experience-outcomes {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
   margin-top: 30px;
-  border-top: 1px solid var(--line-light);
-  border-bottom: 1px solid var(--line-light);
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
 }
 
 .experience-outcomes p {
   display: grid;
   gap: 2px;
   padding: 16px 14px;
-  border-right: 1px solid var(--line-light);
+  border-right: 1px solid var(--line);
 }
 
 .experience-outcomes p:first-child {
@@ -637,7 +616,7 @@ video {
 }
 
 .experience-outcomes span {
-  color: rgba(251, 248, 242, 0.62);
+  color: var(--muted);
   font-size: 12px;
   line-height: 1.45;
 }
@@ -1541,11 +1520,6 @@ video {
     gap: 24px;
   }
 
-  .experience-item.is-featured {
-    margin-inline: calc(-1 * var(--gutter));
-    padding-inline: var(--gutter);
-  }
-
   .experience-outcomes {
     grid-template-columns: 1fr 1fr;
   }
@@ -1560,7 +1534,7 @@ video {
   }
 
   .experience-outcomes p:nth-child(-n + 2) {
-    border-bottom: 1px solid var(--line-light);
+    border-bottom: 1px solid var(--line);
   }
 
   .experience-outcomes-compact p:nth-child(-n + 2) {
