@@ -186,8 +186,7 @@ video {
 
 .hero {
   position: relative;
-  min-height: calc(100svh - 72px);
-  padding: clamp(42px, 5vw, 70px) var(--gutter) 0;
+  padding: clamp(36px, 4vw, 56px) var(--gutter) clamp(28px, 3vw, 42px);
   overflow: hidden;
   background:
     radial-gradient(circle at 76% 14%, rgba(138, 42, 65, 0.08), transparent 27%),
@@ -214,7 +213,7 @@ video {
 .hero-topline {
   display: flex;
   justify-content: space-between;
-  margin-bottom: clamp(42px, 5vw, 68px);
+  margin-bottom: clamp(32px, 4vw, 52px);
   color: var(--wine-700);
   font-size: 12px;
   font-weight: 800;
@@ -247,7 +246,7 @@ video {
   grid-template-columns: minmax(390px, 0.82fr) minmax(460px, 1.18fr);
   gap: clamp(48px, 7vw, 104px);
   align-items: center;
-  padding-bottom: clamp(38px, 4vw, 56px);
+  padding-bottom: clamp(30px, 3vw, 44px);
 }
 
 .hero-identity {
@@ -400,7 +399,68 @@ video {
   display: flex;
   align-items: center;
   gap: 18px;
-  padding: 24px 0 30px;
+  padding: 22px 0 26px;
+}
+
+.hero-directory {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  border-top: 1px solid var(--wine-700);
+  border-bottom: 1px solid var(--line);
+}
+
+.hero-directory a {
+  display: grid;
+  grid-template-columns: 34px 1fr;
+  min-width: 0;
+  padding: 18px clamp(14px, 2vw, 26px) 20px;
+  color: inherit;
+  text-decoration: none;
+  transition: background 180ms ease, color 180ms ease;
+}
+
+.hero-directory a:first-child {
+  padding-left: 0;
+}
+
+.hero-directory a + a {
+  border-left: 1px solid var(--line);
+}
+
+.hero-directory span {
+  grid-row: 1 / 3;
+  color: var(--wine-600);
+  font-family: var(--serif);
+  font-size: 16px;
+}
+
+.hero-directory strong {
+  font-family: var(--serif);
+  font-size: clamp(19px, 1.7vw, 24px);
+  font-weight: 520;
+  letter-spacing: -0.02em;
+  line-height: 1.25;
+}
+
+.hero-directory small {
+  overflow: hidden;
+  color: var(--muted);
+  font-size: 12px;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.hero-directory a:hover,
+.hero-directory a:focus-visible {
+  background: var(--wine-800);
+  color: var(--paper-light);
+}
+
+.hero-directory a:hover span,
+.hero-directory a:hover small,
+.hero-directory a:focus-visible span,
+.hero-directory a:focus-visible small {
+  color: var(--rose);
 }
 
 .button {
@@ -471,11 +531,12 @@ video {
 }
 
 .experience-heading > p {
-  padding-top: 11px;
+  padding-top: 6px;
   color: var(--wine-600);
-  font-size: 12px;
+  font-family: var(--serif);
+  font-size: clamp(18px, 1.8vw, 24px);
   font-weight: 800;
-  letter-spacing: 0.13em;
+  letter-spacing: 0.04em;
   text-transform: uppercase;
 }
 
@@ -819,6 +880,10 @@ video {
   margin-top: 20px;
   color: var(--muted);
   font-size: 14px;
+}
+
+.notes-share {
+  margin-top: 22px;
 }
 
 .demo-murmur > .video-shell {
@@ -1406,6 +1471,18 @@ video {
     grid-template-columns: 130px 1fr;
   }
 
+  .hero-directory {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .hero-directory a:nth-child(3) {
+    border-left: 0;
+  }
+
+  .hero-directory a:nth-child(n + 3) {
+    border-top: 1px solid var(--line);
+  }
+
   .experience-item {
     grid-template-columns: 130px minmax(0, 1fr);
   }
@@ -1566,6 +1643,11 @@ video {
   .hero-actions {
     display: grid;
     grid-template-columns: 1fr 1fr;
+  }
+
+  .hero-directory a,
+  .hero-directory a:first-child {
+    padding: 15px 12px 17px;
   }
 
   .hero-actions .button {
