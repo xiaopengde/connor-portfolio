@@ -1,6 +1,6 @@
 # Connor Pax Portfolio
 
-彭安玺（Connor Pax）的公开个人作品集，定位为：
+彭安玺（Connor Pax）的公开个人网站，定位为：
 
 > ToB AI 产品经理｜模型评测 · Agent Harness · 企业级 AI 落地
 
@@ -22,15 +22,32 @@ http://localhost:8000
 
 不要直接使用 `file://` 打开页面，以免浏览器对剪贴板等能力施加额外限制。
 
-## 内容结构
+## 页面结构
 
-- `index.html`：语义化页面内容与 SEO 信息
+- Hero：职业定位、联系方式、经历概览与可展开的公开视觉简历
+- Selected Demos：Murmur 与 Notes AI
+- Writing & Research：四篇既有公开文章
+- Contact：求职方向与联系方式
+
+代码结构：
+
+- `index.html`：语义化页面内容、视觉简历与 SEO 信息
 - `styles.css`：视觉系统、响应式布局与减少动效设置
-- `script.js`：移动导航、复制微信号与导航状态
+- `script.js`：移动导航、视觉简历、Demo 切换、复制微信号与导航状态
 - `assets/experiments/`：早期产品探索的截图和 GIF
 - `assets/archive/`：不再用于核心叙事的旧文章封面
 - `assets/contact/`：联系信息相关素材
 - `assets/social/`：社交分享图与 favicon
+
+## Murmur Demo 视频
+
+页面已预留原生 `<video controls playsinline preload="metadata">` 模块。当前没有真实录屏，因此不会加载虚假占位视频。
+
+补充真实视频时：
+
+1. 将文件保存为 `assets/demos/murmur-demo.mp4`；
+2. 为页面中的 `#murmur-video` 添加对应 `<source>`；
+3. 移除 `hidden`，并隐藏 `.video-status`。
 
 ## GitHub Pages
 

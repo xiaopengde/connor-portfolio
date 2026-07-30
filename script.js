@@ -1,7 +1,9 @@
 const body = document.body;
 const navToggle = document.querySelector(".nav-toggle");
-const siteNav = document.querySelector(".site-nav");
 const navLinks = [...document.querySelectorAll(".site-nav a")];
+const resumeDialog = document.querySelector("#resume-dialog");
+const resumeOpeners = [...document.querySelectorAll("[data-open-resume]")];
+const resumeCloser = document.querySelector("[data-close-resume]");
 const toast = document.querySelector(".toast");
 
 function closeNavigation() {
@@ -15,17 +17,65 @@ navToggle?.addEventListener("click", () => {
   navToggle.setAttribute("aria-expanded", String(willOpen));
 });
 
-navLinks.forEach((link) => {
-  link.addEventListener("click", closeNavigation);
+navLinks.forEach((link) => link.addEventListener("click", closeNavigation));
+
+function openResume() {
+  closeNavigation();
+  if (!resumeDialog?.open) {
+    resumeDialog?.showModal();
+    body.classList.add("modal-open");
+  }
+}
+
+function closeResume() {
+  resumeDialog?.close();
+}
+
+resumeOpeners.forEach((button) => button.addEventListener("click", openResume));
+resumeCloser?.addEventListener("click", closeResume);
+
+resumeDialog?.addEventListener("close", () => {
+  body.classList.remove("modal-open");
+});
+
+resumeDialog?.addEventListener("click", (event) => {
+  const bounds = resumeDialog.getBoundingClientRect();
+  const isBackdrop =
+    event.clientX < bounds.left ||
+    event.clientX > bounds.right ||
+    event.clientY < bounds.top ||
+    event.clientY > bounds.bottom;
+
+  if (isBackdrop) closeResume();
 });
 
 document.addEventListener("keydown", (event) => {
-  if (event.key === "Escape") {
+  if (event.key === "Escape" && body.classList.contains("nav-open")) {
     closeNavigation();
   }
 });
 
-const copyButton = document.querySelector("[data-copy]");
+const demoButtons = [...document.querySelectorAll("[data-demo-src]")];
+const demoImage = document.querySelector("#notes-demo-image");
+const demoCaption = document.querySelector("#notes-demo-caption");
+
+demoButtons.forEach((button) => {
+  button.addEventListener("click", () => {
+    demoButtons.forEach((item) => {
+      const isActive = item === button;
+      item.classList.toggle("is-active", isActive);
+      item.setAttribute("aria-pressed", String(isActive));
+    });
+
+    if (demoImage) {
+      demoImage.src = button.dataset.demoSrc;
+      demoImage.alt = button.dataset.demoAlt;
+    }
+
+    if (demoCaption) demoCaption.textContent = button.dataset.demoCaption;
+  });
+});
+
 let toastTimer;
 
 function showToast(message) {
@@ -33,13 +83,11 @@ function showToast(message) {
   toast.textContent = message;
   toast.classList.add("is-visible");
   window.clearTimeout(toastTimer);
-  toastTimer = window.setTimeout(() => {
-    toast.classList.remove("is-visible");
-  }, 1800);
+  toastTimer = window.setTimeout(() => toast.classList.remove("is-visible"), 1800);
 }
 
-copyButton?.addEventListener("click", async () => {
-  const value = copyButton.dataset.copy;
+document.querySelector("[data-copy]")?.addEventListener("click", async (event) => {
+  const value = event.currentTarget.dataset.copy;
   try {
     await navigator.clipboard.writeText(value);
     showToast(`已复制微信号：${value}`);
@@ -48,24 +96,24 @@ copyButton?.addEventListener("click", async () => {
   }
 });
 
-const sections = [...document.querySelectorAll("main section[id]")];
-
 if ("IntersectionObserver" in window) {
-  const sectionObserver = new IntersectionObserver(
+  const sections = [...document.querySelectorAll("main section[id]")];
+  const observer = new IntersectionObserver(
     (entries) => {
       const visible = entries
         .filter((entry) => entry.isIntersecting)
         .sort((a, b) => b.intersectionRatio - a.intersectionRatio)[0];
 
       if (!visible) return;
-
       navLinks.forEach((link) => {
-        const target = link.getAttribute("href");
-        link.toggleAttribute("aria-current", target === `#${visible.target.id}`);
+        link.toggleAttribute(
+          "aria-current",
+          link.getAttribute("href") === `#${visible.target.id}`
+        );
       });
     },
     { rootMargin: "-20% 0px -65% 0px", threshold: [0, 0.2, 0.5] }
   );
 
-  sections.forEach((section) => sectionObserver.observe(section));
+  sections.forEach((section) => observer.observe(section));
 }
