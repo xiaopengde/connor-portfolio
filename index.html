@@ -249,14 +249,12 @@
             <a class="button button-wine" href="https://github.com/xiaopengde/murmur" target="_blank" rel="noopener noreferrer">查看 GitHub 仓库 ↗</a>
           </div>
 
-          <div class="video-shell" data-video-state="pending">
-            <div class="video-status">
-              <span>REAL DEMO VIDEO</span>
-              <strong>真实录屏待补</strong>
-              <p>这里已经预留响应式视频模块。加入真实 Murmur 操作录屏后，会直接替换本说明，不使用伪造 Demo。</p>
-              <code>assets/demos/murmur-demo.mp4</code>
-            </div>
-            <video id="murmur-video" controls playsinline preload="metadata" poster="assets/social/og-portfolio.png" data-src="assets/demos/murmur-demo.mp4" aria-label="Murmur 本地录音转录演示" hidden></video>
+          <div class="video-shell">
+            <video id="murmur-video" controls playsinline preload="metadata" poster="assets/demos/murmur-poster.jpg" aria-label="Murmur 本地录音转录演示">
+              <source src="assets/demos/murmur-demo.mp4" type="video/mp4">
+              当前浏览器不支持 HTML5 视频，请前往 GitHub 仓库了解 Murmur。
+            </video>
+            <p class="video-caption"><span>REAL DEMO</span> 16 秒真实录屏 · 本地转录并输出 Markdown、TXT、SRT 与原始音频</p>
           </div>
         </div>
       </article>

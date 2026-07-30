@@ -810,84 +810,33 @@ video {
 }
 
 .video-shell {
-  position: relative;
-  aspect-ratio: 16 / 10;
-  min-height: 390px;
-  padding: clamp(28px, 4vw, 52px);
-  border: 1px solid rgba(251, 248, 242, 0.22);
-  background:
-    linear-gradient(rgba(255,255,255,0.025) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(255,255,255,0.025) 1px, transparent 1px),
-    var(--wine-950);
-  background-size: 36px 36px;
+  padding: 10px;
+  border: 1px solid var(--wine-900);
+  background: var(--wine-950);
   color: var(--paper-light);
-}
-
-.video-shell::before,
-.video-shell::after {
-  position: absolute;
-  width: 38px;
-  height: 38px;
-  border-color: var(--rose);
-  opacity: 0.5;
-  content: "";
-}
-
-.video-shell::before {
-  top: 18px;
-  left: 18px;
-  border-top: 1px solid;
-  border-left: 1px solid;
-}
-
-.video-shell::after {
-  right: 18px;
-  bottom: 18px;
-  border-right: 1px solid;
-  border-bottom: 1px solid;
-}
-
-.video-status {
-  display: flex;
-  height: 100%;
-  flex-direction: column;
-  justify-content: flex-end;
-}
-
-.video-status > span {
-  color: var(--rose);
-  font-size: 12px;
-  font-weight: 800;
-  letter-spacing: 0.13em;
-}
-
-.video-status strong {
-  margin-top: 12px;
-  font-family: var(--serif);
-  font-size: clamp(34px, 4.2vw, 58px);
-  font-weight: 450;
-}
-
-.video-status p {
-  max-width: 520px;
-  margin-top: 16px;
-  color: rgba(251, 248, 242, 0.64);
-  font-size: 13px;
-}
-
-.video-status code {
-  width: fit-content;
-  margin-top: 22px;
-  padding: 6px 10px;
-  border: 1px solid var(--line-light);
-  color: rgba(251, 248, 242, 0.52);
-  font-size: 12px;
 }
 
 .video-shell video {
   width: 100%;
-  height: 100%;
-  object-fit: cover;
+  aspect-ratio: 1920 / 1062;
+  background: #000;
+  object-fit: contain;
+}
+
+.video-caption {
+  display: flex;
+  gap: 10px;
+  padding: 11px 4px 2px;
+  color: rgba(251, 248, 242, 0.68);
+  font-size: 12px;
+  line-height: 1.55;
+}
+
+.video-caption span {
+  flex: 0 0 auto;
+  color: var(--rose);
+  font-weight: 800;
+  letter-spacing: 0.1em;
 }
 
 .demo-notes {
@@ -1398,10 +1347,6 @@ video {
     grid-template-columns: 1fr;
   }
 
-  .video-shell {
-    min-height: 440px;
-  }
-
   .article-index a {
     grid-template-columns: 45px 135px 1fr 22px;
   }
@@ -1623,10 +1568,6 @@ video {
     grid-template-columns: 1fr;
   }
 
-  .video-shell {
-    min-height: 360px;
-  }
-
   .notes-copy {
     padding: 24px 0 0;
     border-top: 1px solid var(--wine-600);
@@ -1718,10 +1659,6 @@ video {
     max-width: 172px;
     justify-content: flex-end;
     text-align: right;
-  }
-
-  .video-shell {
-    min-height: 330px;
   }
 
   .contact-email {

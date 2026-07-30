@@ -36,19 +36,17 @@ http://localhost:8000
 - `styles.css`：视觉系统、响应式布局与减少动效设置
 - `script.js`：移动导航、分段经历展开、视觉简历、Demo 切换、复制微信号与导航状态
 - `assets/experiments/`：早期产品探索的截图和 GIF
+- `assets/demos/`：Murmur 真实演示视频与 poster
 - `assets/archive/`：不再用于核心叙事的旧文章封面
 - `assets/contact/`：联系信息相关素材
 - `assets/social/`：社交分享图与 favicon
 
 ## Murmur Demo 视频
 
-页面已预留原生 `<video controls playsinline preload="metadata">` 模块。当前没有真实录屏，因此不会加载虚假占位视频。
+页面使用原生 `<video controls playsinline preload="metadata">` 播放真实操作录屏：
 
-补充真实视频时：
-
-1. 将文件保存为 `assets/demos/murmur-demo.mp4`；
-2. 为页面中的 `#murmur-video` 添加对应 `<source>`；
-3. 移除 `hidden`，并隐藏 `.video-status`。
+- `assets/demos/murmur-demo.mp4`：网页优化后的 H.264 MP4
+- `assets/demos/murmur-poster.jpg`：从真实录屏截取的 poster
 
 ## GitHub Pages
 
