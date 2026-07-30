@@ -779,6 +779,42 @@ video {
   line-height: 1.65;
 }
 
+.murmur-advantages {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  margin-top: 26px;
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+  list-style: none;
+}
+
+.murmur-advantages li {
+  display: grid;
+  gap: 4px;
+  padding: 14px 16px;
+}
+
+.murmur-advantages li:nth-child(odd) {
+  padding-left: 0;
+  border-right: 1px solid var(--line);
+}
+
+.murmur-advantages li:nth-child(-n + 2) {
+  border-bottom: 1px solid var(--line);
+}
+
+.murmur-advantages strong {
+  color: var(--wine-600);
+  font-size: 12px;
+  letter-spacing: 0.045em;
+}
+
+.murmur-advantages span {
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.55;
+}
+
 .notes-copy > p:not(.lead) {
   margin-top: 20px;
   color: var(--muted);
@@ -1716,6 +1752,21 @@ video {
 
   .murmur-facts {
     grid-template-columns: 1fr;
+  }
+
+  .murmur-advantages {
+    grid-template-columns: 1fr;
+  }
+
+  .murmur-advantages li,
+  .murmur-advantages li:nth-child(odd) {
+    padding: 12px 0;
+    border-right: 0;
+    border-bottom: 1px solid var(--line);
+  }
+
+  .murmur-advantages li:last-child {
+    border-bottom: 0;
   }
 
   .murmur-facts div,
