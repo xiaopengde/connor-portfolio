@@ -581,6 +581,63 @@ video {
   font-size: 12px;
 }
 
+.experience-toggle {
+  display: inline-flex;
+  margin-top: 22px;
+  padding: 0 0 6px;
+  align-items: center;
+  gap: 18px;
+  border: 0;
+  border-bottom: 1px solid var(--wine-600);
+  background: transparent;
+  color: var(--wine-700);
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  cursor: pointer;
+}
+
+.experience-toggle i {
+  font-family: var(--serif);
+  font-size: 19px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 1;
+}
+
+.experience-expanded {
+  margin-top: 22px;
+  padding: 22px 24px;
+  border-left: 2px solid var(--wine-600);
+  background: rgba(232, 222, 209, 0.45);
+}
+
+.experience-detail .experience-expanded ul {
+  display: grid;
+  gap: 16px;
+  margin: 0;
+}
+
+.experience-detail .experience-expanded li {
+  display: grid;
+  grid-template-columns: minmax(120px, 0.32fr) minmax(0, 1fr);
+  gap: 22px;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+}
+
+.experience-expanded strong {
+  color: var(--wine-700);
+  font-size: 13px;
+}
+
+.experience-expanded span {
+  color: var(--ink-soft);
+  font-size: 13px;
+  line-height: 1.65;
+}
+
 .experience-item.is-current {
   border-top: 3px solid var(--wine-700);
 }
@@ -1518,6 +1575,11 @@ video {
 
   .experience-item {
     gap: 24px;
+  }
+
+  .experience-detail .experience-expanded li {
+    grid-template-columns: 1fr;
+    gap: 4px;
   }
 
   .experience-outcomes {

@@ -34,7 +34,7 @@ http://localhost:8000
 
 - `index.html`：语义化页面内容、视觉简历与 SEO 信息
 - `styles.css`：视觉系统、响应式布局与减少动效设置
-- `script.js`：移动导航、视觉简历、Demo 切换、复制微信号与导航状态
+- `script.js`：移动导航、分段经历展开、视觉简历、Demo 切换、复制微信号与导航状态
 - `assets/experiments/`：早期产品探索的截图和 GIF
 - `assets/archive/`：不再用于核心叙事的旧文章封面
 - `assets/contact/`：联系信息相关素材

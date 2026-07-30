@@ -55,6 +55,24 @@ document.addEventListener("keydown", (event) => {
   }
 });
 
+const experienceToggles = [...document.querySelectorAll("[data-experience-toggle]")];
+
+experienceToggles.forEach((button) => {
+  button.addEventListener("click", () => {
+    const panel = document.getElementById(button.getAttribute("aria-controls"));
+    if (!panel) return;
+
+    const willOpen = button.getAttribute("aria-expanded") !== "true";
+    button.setAttribute("aria-expanded", String(willOpen));
+    panel.hidden = !willOpen;
+
+    const label = button.querySelector("span");
+    const icon = button.querySelector("i");
+    if (label) label.textContent = willOpen ? "收起完整经历" : "展开完整经历";
+    if (icon) icon.textContent = willOpen ? "−" : "+";
+  });
+});
+
 const demoButtons = [...document.querySelectorAll("[data-demo-src]")];
 const demoImage = document.querySelector("#notes-demo-image");
 const demoCaption = document.querySelector("#notes-demo-caption");
