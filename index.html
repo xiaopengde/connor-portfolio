@@ -49,6 +49,7 @@
       <span>Menu</span><i aria-hidden="true"></i>
     </button>
     <nav class="site-nav" id="site-nav" aria-label="主导航">
+      <a href="#experience">Experience</a>
       <a href="#demos">Demos</a>
       <a href="#writing">Writing</a>
       <button type="button" data-open-resume>简历</button>
@@ -87,7 +88,7 @@
       <div class="career-rail" aria-label="实习经历概览">
         <div class="career-rail-head">
           <p>Experience</p>
-          <button type="button" data-open-resume>展开完整简历 +</button>
+          <a href="#experience">查看详细经历 ↓</a>
         </div>
         <ol>
           <li><time>2026</time><strong>字节跳动</strong><span>飞书多维表格 · AI 产品</span></li>
@@ -97,16 +98,103 @@
         </ol>
       </div>
 
-      <div class="evidence-row" aria-label="Keeta AI Copilot 公开成果">
-        <p><span>Keeta Copilot</span><strong>&lt; 3s</strong><small>端到端输出</small></p>
-        <p><span>Keeta Copilot</span><strong>−80%</strong><small>单次触发 Token</small></p>
-        <p><span>Keeta Copilot</span><strong>−18%</strong><small>客服平均处理时长</small></p>
+    </section>
+
+    <section class="experience" id="experience" aria-labelledby="experience-title">
+      <header class="experience-heading">
+        <p>01 / Experience</p>
+        <div>
+          <h2 id="experience-title">从模型评测到 Agent，<br><em>把 AI 放进真实业务。</em></h2>
+          <span>四段实习覆盖模型研究、评测体系、企业 Copilot 与工作流产品。数字不再单独陈列，而是回到对应项目和判断中。</span>
+        </div>
+      </header>
+
+      <div class="experience-list">
+        <article class="experience-item is-current">
+          <div class="experience-meta">
+            <time>2026.06 — 至今</time>
+            <span>Current</span>
+          </div>
+          <div class="experience-role">
+            <p>字节跳动</p>
+            <h3>飞书多维表格</h3>
+            <span>AI 产品经理实习生</span>
+          </div>
+          <div class="experience-detail">
+            <p>围绕飞书多维表格的 AI Work OS 方向，参与工作流触发、容错与 QA、数据连接和产品知识 Skill 的产品工作，将模型能力放进企业用户可以理解、验证和持续使用的流程。</p>
+            <ul aria-label="飞书工作重点">
+              <li>Workflow Trigger</li>
+              <li>Quality &amp; Reliability</li>
+              <li>Product Knowledge Skill</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="experience-item is-featured">
+          <div class="experience-meta">
+            <time>2026.04 — 2026.06</time>
+            <span>Product Owner</span>
+          </div>
+          <div class="experience-role">
+            <p>美团 · Keeta</p>
+            <h3>海外客服 AI Copilot</h3>
+            <span>AI 产品经理 / Product Owner</span>
+          </div>
+          <div class="experience-detail">
+            <p>把客服 SOP 拆解为可执行的确定性流程，通过状态管理、动态 Context、LLM 生成与评测闭环控制回答质量，并推动离线评测、灰度上线和持续迭代。</p>
+            <div class="experience-outcomes" aria-label="Keeta AI Copilot 公开成果">
+              <p><strong>&lt; 3s</strong><span>端到端输出</span></p>
+              <p><strong>−80%</strong><span>单次触发 Token</span></p>
+              <p><strong>≈20%</strong><span>使用率从接近零提升</span></p>
+              <p><strong>−18%</strong><span>客服平均处理时长</span></p>
+            </div>
+          </div>
+        </article>
+
+        <article class="experience-item">
+          <div class="experience-meta">
+            <time>2025.11 — 2026.04</time>
+            <span>Evaluation</span>
+          </div>
+          <div class="experience-role">
+            <p>微软亚洲人工智能工程院</p>
+            <h3>M365 Copilot</h3>
+            <span>AI 产品经理实习生</span>
+          </div>
+          <div class="experience-detail">
+            <p>围绕 AI PPT 搭建评测集与 Rubric，结合 LLM-as-Judge 和人工评测定位 Bad Case，再将归因结果反馈到工具链与 Prompt 迭代；同时参与销售 Agent 的产品化探索。</p>
+            <div class="experience-outcomes experience-outcomes-compact" aria-label="M365 Copilot 公开成果">
+              <p><strong>−15%</strong><span>事实性幻觉</span></p>
+              <p><strong>+10%</strong><span>美学效果</span></p>
+            </div>
+          </div>
+        </article>
+
+        <article class="experience-item">
+          <div class="experience-meta">
+            <time>2025.07 — 2025.10</time>
+            <span>Research</span>
+          </div>
+          <div class="experience-role">
+            <p>作业帮</p>
+            <h3>AIGC 产品战略</h3>
+            <span>总部行研组</span>
+          </div>
+          <div class="experience-detail">
+            <p>参与基座模型 Benchmark、用户研究与训练数据优化，从能力比较和真实需求出发判断教育场景中的 AIGC 产品机会，为后续企业级 AI 产品实践建立研究方法。</p>
+            <ul aria-label="作业帮工作重点">
+              <li>Model Benchmark</li>
+              <li>User Research</li>
+              <li>Training Data</li>
+            </ul>
+          </div>
+        </article>
       </div>
     </section>
 
     <section class="demos" id="demos" aria-labelledby="demos-title">
       <header class="section-cover">
-        <p>01 / Selected Demos</p>
+        <p>02 / Selected Demos</p>
         <h2 id="demos-title">少一点项目数量，<br>多一点真实可用。</h2>
         <span>两个独立作品，分别回答“如何把工具做完整”和“如何让 AI 交互更自然”。</span>
       </header>
@@ -172,7 +260,7 @@
     <section class="writing" id="writing" aria-labelledby="writing-title">
       <header class="section-heading">
         <div>
-          <p>02 / Writing & Research</p>
+          <p>03 / Writing & Research</p>
           <h2 id="writing-title">个人技术博客与产品体验，<br>欢迎关注</h2>
         </div>
       </header>
@@ -211,7 +299,7 @@
     </section>
 
     <section class="contact" id="contact" aria-labelledby="contact-title">
-      <p class="contact-index">03 / Contact</p>
+      <p class="contact-index">04 / Contact</p>
       <div class="contact-grid">
         <h2 id="contact-title">如果你也在思考<br>AI 如何真正进入业务，<br><em>欢迎联系。</em></h2>
         <div class="contact-details">
