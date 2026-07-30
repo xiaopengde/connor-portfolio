@@ -590,11 +590,6 @@ video {
 .experience-heading > p {
   padding-top: 6px;
   color: var(--wine-600);
-  font-family: var(--serif);
-  font-size: clamp(18px, 1.8vw, 24px);
-  font-weight: 800;
-  letter-spacing: 0.04em;
-  text-transform: uppercase;
 }
 
 .experience-heading h2 {
@@ -825,10 +820,6 @@ video {
 .section-cover > p {
   justify-self: end;
   color: var(--rose);
-  font-size: 13px;
-  font-weight: 800;
-  letter-spacing: 0.13em;
-  text-transform: uppercase;
 }
 
 .section-cover h2 {
@@ -1086,9 +1077,17 @@ video {
 .section-heading > div > p {
   margin-bottom: 18px;
   color: var(--wine-600);
-  font-size: 12px;
+}
+
+.experience-heading > p,
+.section-cover > p,
+.section-heading > div > p,
+.contact-index {
+  font-family: var(--serif);
+  font-size: clamp(18px, 1.8vw, 24px);
   font-weight: 800;
-  letter-spacing: 0.13em;
+  letter-spacing: 0.04em;
+  line-height: 1.25;
   text-transform: uppercase;
 }
 
@@ -1175,10 +1174,6 @@ video {
 .contact-index {
   margin-bottom: 54px;
   color: var(--rose);
-  font-size: 12px;
-  font-weight: 800;
-  letter-spacing: 0.13em;
-  text-transform: uppercase;
 }
 
 .contact-grid {
