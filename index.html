@@ -98,26 +98,33 @@
         <a class="inline-link" href="https://www.linkedin.com/in/connor-pax" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
       </div>
 
-      <nav class="hero-directory" aria-label="网站目录">
+    </section>
+
+    <section class="portfolio-directory" id="work-index" aria-labelledby="directory-title">
+      <header>
+        <p>Portfolio Index</p>
+        <h2 id="directory-title">作品目录</h2>
+      </header>
+      <nav aria-label="作品目录">
         <a href="#experience">
           <span>01</span>
-          <strong>Experience</strong>
-          <small>四段 AI 产品实习</small>
+          <div><strong>Experience</strong><small>四段 AI 产品实习 · 从研究评测到工作流产品</small></div>
+          <em>经历</em>
         </a>
-        <a href="#demos">
+        <a href="#murmur">
           <span>02</span>
-          <strong>Demos</strong>
-          <small>Murmur · Notes AI</small>
+          <div><strong>Murmur</strong><small>免费、本地、多格式的 Agent-first 转录工作流</small></div>
+          <em>Open Source</em>
+        </a>
+        <a href="#notes-ai">
+          <span>03</span>
+          <div><strong>Notes AI</strong><small>与写作者共执一支笔的编辑器内 AI 助手</small></div>
+          <em>Demo</em>
         </a>
         <a href="#writing">
-          <span>03</span>
-          <strong>Writing</strong>
-          <small>产品研究与体验</small>
-        </a>
-        <a href="#contact">
           <span>04</span>
-          <strong>Contact</strong>
-          <small>Email · WeChat</small>
+          <div><strong>Writing &amp; Research</strong><small>个人技术博客与产品体验</small></div>
+          <em>Articles</em>
         </a>
       </nav>
     </section>
@@ -224,7 +231,7 @@
           <div class="experience-role">
             <p>作业帮</p>
             <h3>总部行研组</h3>
-            <span>AI 产品策略实习生</span>
+            <span>AIGC 数据策略</span>
           </div>
           <div class="experience-detail">
             <p>参与基座模型 Benchmark、用户研究与训练数据优化，从能力比较和真实需求出发判断教育场景中的 AIGC 产品机会，为后续企业级 AI 产品实践建立研究方法。</p>
@@ -253,7 +260,7 @@
         <span>两个独立作品，分别回答“如何把工具做完整”和“如何让 AI 交互更自然”。</span>
       </header>
 
-      <article class="demo demo-murmur" aria-labelledby="murmur-title">
+      <article class="demo demo-murmur" id="murmur" aria-labelledby="murmur-title">
         <div class="murmur-intro">
           <div class="demo-heading">
             <p>Demo 01 · Open Source</p>
@@ -292,7 +299,7 @@
         </dl>
       </article>
 
-      <article class="demo demo-notes" aria-labelledby="notes-title">
+      <article class="demo demo-notes" id="notes-ai" aria-labelledby="notes-title">
         <div class="notes-intro">
           <div class="demo-heading">
             <p>Demo 02 · Earlier Build</p>
@@ -308,9 +315,9 @@
 
         <div class="notes-player">
           <div class="notes-tabs" role="group" aria-label="Notes AI 功能演示">
-            <button type="button" class="is-active" aria-pressed="true" data-demo-src="assets/experiments/autocomplete-demo.gif" data-demo-alt="Notes AI 在编辑器中提供文章续写建议" data-demo-caption="实时续写 · 用 Tab 接受建议">智能续写</button>
-            <button type="button" aria-pressed="false" data-demo-src="assets/experiments/smart-visualize.gif" data-demo-alt="Notes AI 将选中文字转为可视化内容" data-demo-caption="智能可视化 · 将选中文段转成视觉内容">智能可视化</button>
-            <button type="button" aria-pressed="false" data-demo-src="assets/experiments/format-optimize.gif" data-demo-alt="Notes AI 自动优化文档格式" data-demo-caption="格式优化 · 在当前文档内完成排版整理">格式优化</button>
+            <button type="button" class="is-active" aria-pressed="true" data-demo-src="assets/experiments/autocomplete-demo.gif" data-demo-alt="Notes AI 在编辑器中提供文章续写建议" data-demo-caption="实时续写 · 用 Tab 接受建议"><span aria-hidden="true">✍️</span> 智能续写</button>
+            <button type="button" aria-pressed="false" data-demo-src="assets/experiments/smart-visualize.gif" data-demo-alt="Notes AI 将选中文字转为可视化内容" data-demo-caption="智能可视化 · 将选中文段转成视觉内容"><span aria-hidden="true">📊</span> 智能可视化</button>
+            <button type="button" aria-pressed="false" data-demo-src="assets/experiments/format-optimize.gif" data-demo-alt="Notes AI 自动优化文档格式" data-demo-caption="格式优化 · 在当前文档内完成排版整理"><span aria-hidden="true">✨</span> 格式优化</button>
           </div>
           <figure>
             <img id="notes-demo-image" src="assets/experiments/autocomplete-demo.gif" width="1354" height="732" alt="Notes AI 在编辑器中提供文章续写建议">
@@ -430,7 +437,7 @@
           <article>
             <time>2025.07 — 2025.10</time>
             <h4>作业帮 · 总部行研组</h4>
-            <p>AIGC 产品战略</p>
+            <p>AIGC 数据策略</p>
             <span>基座模型 Benchmark、用户研究与训练数据优化。</span>
           </article>
         </div>
