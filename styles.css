@@ -186,7 +186,8 @@ video {
 
 .hero {
   position: relative;
-  padding: clamp(48px, 7vw, 88px) var(--gutter) 0;
+  min-height: calc(100svh - 72px);
+  padding: clamp(42px, 5vw, 70px) var(--gutter) 0;
   overflow: hidden;
   background:
     radial-gradient(circle at 76% 14%, rgba(138, 42, 65, 0.08), transparent 27%),
@@ -213,7 +214,7 @@ video {
 .hero-topline {
   display: flex;
   justify-content: space-between;
-  margin-bottom: clamp(64px, 8vw, 104px);
+  margin-bottom: clamp(42px, 5vw, 68px);
   color: var(--wine-700);
   font-size: 12px;
   font-weight: 800;
@@ -225,7 +226,12 @@ video {
   display: flex;
   align-items: center;
   gap: 9px;
+  padding: 7px 12px;
+  border: 1px solid rgba(104, 23, 43, 0.28);
+  border-radius: 999px;
   color: var(--wine-800);
+  font-size: 14px;
+  letter-spacing: 0.06em;
 }
 
 .recruiting span {
@@ -238,49 +244,59 @@ video {
 
 .hero-copy {
   display: grid;
-  grid-template-columns: minmax(550px, 1.4fr) minmax(310px, 0.6fr);
-  gap: clamp(50px, 8vw, 120px);
-  align-items: end;
-  padding-bottom: clamp(42px, 5vw, 66px);
-  border-bottom: 1px solid var(--line);
+  grid-template-columns: minmax(390px, 0.82fr) minmax(460px, 1.18fr);
+  gap: clamp(48px, 7vw, 104px);
+  align-items: center;
+  padding-bottom: clamp(38px, 4vw, 56px);
 }
 
-.hero-name {
-  grid-column: 1 / -1;
-  margin-bottom: -24px;
-  color: var(--ink-soft);
-  font-size: 16px;
-  font-weight: 750;
+.hero-identity {
+  min-width: 0;
 }
 
-.hero-name em {
-  color: var(--muted);
-  font-family: var(--serif);
-  font-weight: 400;
+.hero-identity .position {
+  margin-bottom: 18px;
 }
 
 .hero h1 {
   font-family: var(--serif);
-  font-size: clamp(56px, 7.2vw, 104px);
-  font-weight: 500;
-  letter-spacing: -0.065em;
-  line-height: 0.98;
+  font-weight: 520;
+  letter-spacing: -0.075em;
+  line-height: 0.84;
+}
+
+.hero h1 span {
+  display: block;
+  font-size: clamp(82px, 10.5vw, 152px);
+  white-space: nowrap;
 }
 
 .hero h1 em {
+  display: block;
+  margin-top: 30px;
   color: var(--wine-700);
-  font-weight: 400;
+  font-size: clamp(25px, 2.6vw, 38px);
+  font-weight: 450;
+  letter-spacing: -0.035em;
+  line-height: 1;
 }
 
 .hero-side {
-  padding-bottom: 6px;
+  padding-top: 38px;
 }
 
-.hero-side > p:not(.position) {
-  color: var(--ink-soft);
+.hero-statement {
+  max-width: 760px;
+  color: var(--ink);
   font-family: var(--serif);
-  font-size: clamp(17px, 1.7vw, 22px);
-  line-height: 1.7;
+  font-size: clamp(29px, 3.35vw, 52px);
+  letter-spacing: -0.035em;
+  line-height: 1.35;
+}
+
+.hero-statement em {
+  color: var(--wine-700);
+  font-weight: 450;
 }
 
 .position {
@@ -295,8 +311,9 @@ video {
 .current-role {
   display: grid;
   grid-template-columns: 46px 1fr;
-  margin-top: 27px;
-  padding: 16px 0 0;
+  max-width: 620px;
+  margin-top: 32px;
+  padding: 18px 0 0;
   border-top: 1px solid var(--line);
 }
 
@@ -310,7 +327,7 @@ video {
 
 .current-role strong {
   color: var(--ink);
-  font-size: 14px;
+  font-size: 15px;
 }
 
 .current-role small {
@@ -318,11 +335,72 @@ video {
   font-size: 12px;
 }
 
+.hero-contact {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+}
+
+.hero-contact-item {
+  position: relative;
+  display: grid;
+  min-width: 0;
+  padding: 24px 30px 26px 0;
+  color: inherit;
+  text-decoration: none;
+}
+
+.hero-contact-item + .hero-contact-item {
+  padding-left: clamp(24px, 4vw, 56px);
+  border-left: 1px solid var(--line);
+}
+
+.hero-contact-item > span {
+  margin-bottom: 3px;
+  color: var(--wine-600);
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.hero-contact-item > strong {
+  overflow-wrap: anywhere;
+  font-family: var(--serif);
+  font-size: clamp(25px, 2.5vw, 37px);
+  font-weight: 520;
+  letter-spacing: -0.025em;
+  line-height: 1.25;
+}
+
+.hero-contact-item:hover > strong {
+  color: var(--wine-700);
+}
+
+.hero-wechat {
+  grid-template-columns: 1fr auto;
+}
+
+.hero-wechat > span {
+  grid-column: 1 / -1;
+}
+
+.hero-wechat button {
+  align-self: center;
+  border: 0;
+  background: transparent;
+  color: var(--wine-700);
+  font-size: 12px;
+  font-weight: 800;
+  cursor: pointer;
+}
+
 .hero-actions {
   display: flex;
   align-items: center;
   gap: 18px;
-  padding: 28px 0 44px;
+  padding: 24px 0 30px;
 }
 
 .button {
@@ -371,70 +449,6 @@ video {
   font-weight: 750;
   text-decoration-color: var(--rose);
   text-underline-offset: 6px;
-}
-
-.career-rail {
-  padding: 25px 0 30px;
-  border-top: 1px solid var(--line);
-}
-
-.career-rail-head {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  margin-bottom: 24px;
-}
-
-.career-rail-head p,
-.career-rail-head a {
-  color: var(--wine-700);
-  font-size: 12px;
-  font-weight: 800;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
-}
-
-.career-rail-head a {
-  text-decoration: none;
-}
-
-.career-rail ol {
-  display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  list-style: none;
-}
-
-.career-rail li {
-  display: grid;
-  padding: 0 24px;
-  border-right: 1px solid var(--line);
-}
-
-.career-rail li:first-child {
-  padding-left: 0;
-}
-
-.career-rail li:last-child {
-  padding-right: 0;
-  border-right: 0;
-}
-
-.career-rail time {
-  color: var(--muted);
-  font-size: 12px;
-}
-
-.career-rail strong {
-  margin-top: 5px;
-  font-family: var(--serif);
-  font-size: 23px;
-}
-
-.career-rail span {
-  margin-top: 4px;
-  color: var(--muted);
-  font-size: 12px;
-  line-height: 1.5;
 }
 
 .experience {
@@ -1321,34 +1335,15 @@ video {
 @media (max-width: 980px) {
   .hero-copy {
     grid-template-columns: 1fr;
-  }
-
-  .hero-name {
-    margin-bottom: -8px;
+    gap: 38px;
   }
 
   .hero-side {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 36px;
-  }
-
-  .position {
-    grid-column: 1 / -1;
-    margin-bottom: -18px;
+    padding-top: 0;
   }
 
   .current-role {
-    margin-top: 0;
-  }
-
-  .career-rail ol {
-    grid-template-columns: 1fr 1fr;
-    gap: 24px 0;
-  }
-
-  .career-rail li:nth-child(2) {
-    border-right: 0;
+    margin-top: 28px;
   }
 
   .experience-heading {
@@ -1486,17 +1481,34 @@ video {
   }
 
   .hero-topline {
-    margin-bottom: 62px;
+    margin-bottom: 46px;
   }
 
-  .hero h1 {
-    font-size: clamp(48px, 14vw, 64px);
-    line-height: 1.01;
+  .hero h1 span {
+    font-size: clamp(72px, 22vw, 108px);
   }
 
-  .hero-side {
+  .hero h1 em {
+    margin-top: 24px;
+    font-size: 27px;
+  }
+
+  .hero-statement {
+    font-size: clamp(28px, 7.5vw, 42px);
+  }
+
+  .hero-contact {
     grid-template-columns: 1fr;
-    gap: 26px;
+  }
+
+  .hero-contact-item,
+  .hero-contact-item + .hero-contact-item {
+    padding: 19px 0 21px;
+    border-left: 0;
+  }
+
+  .hero-contact-item + .hero-contact-item {
+    border-top: 1px solid var(--line);
   }
 
   .hero-actions {
@@ -1506,27 +1518,6 @@ video {
 
   .hero-actions .button {
     grid-column: 1 / -1;
-  }
-
-  .career-rail ol {
-    grid-template-columns: 1fr;
-    gap: 0;
-  }
-
-  .career-rail li,
-  .career-rail li:first-child,
-  .career-rail li:last-child {
-    padding: 16px 0;
-    border-right: 0;
-    border-bottom: 1px solid var(--line);
-  }
-
-  .career-rail li:last-child {
-    border-bottom: 0;
-  }
-
-  .career-rail strong {
-    font-size: 21px;
   }
 
   .experience-heading,
@@ -1688,15 +1679,9 @@ video {
   }
 
   .recruiting {
-    max-width: 118px;
+    max-width: 172px;
     justify-content: flex-end;
     text-align: right;
-  }
-
-  .career-rail-head {
-    align-items: flex-start;
-    gap: 14px;
-    flex-direction: column;
   }
 
   .video-shell {

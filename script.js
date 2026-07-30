@@ -86,14 +86,16 @@ function showToast(message) {
   toastTimer = window.setTimeout(() => toast.classList.remove("is-visible"), 1800);
 }
 
-document.querySelector("[data-copy]")?.addEventListener("click", async (event) => {
-  const value = event.currentTarget.dataset.copy;
-  try {
-    await navigator.clipboard.writeText(value);
-    showToast(`已复制微信号：${value}`);
-  } catch {
-    showToast(`微信号：${value}`);
-  }
+document.querySelectorAll("[data-copy]").forEach((button) => {
+  button.addEventListener("click", async (event) => {
+    const value = event.currentTarget.dataset.copy;
+    try {
+      await navigator.clipboard.writeText(value);
+      showToast(`已复制微信号：${value}`);
+    } catch {
+      showToast(`微信号：${value}`);
+    }
+  });
 });
 
 if ("IntersectionObserver" in window) {

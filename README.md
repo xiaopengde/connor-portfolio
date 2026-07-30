@@ -24,7 +24,7 @@ http://localhost:8000
 
 ## 页面结构
 
-- Hero：职业定位、联系方式、经历概览与可展开的公开视觉简历
+- Hero：放大的个人身份、秋招状态、邮箱、微信号与可展开的公开视觉简历
 - Experience：四段实习经历与对应的公开成果
 - Selected Demos：Murmur 与 Notes AI
 - Writing & Research：四篇既有公开文章
