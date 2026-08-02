@@ -107,6 +107,7 @@ function showToast(message) {
 document.querySelectorAll("[data-copy]").forEach((button) => {
   button.addEventListener("click", async (event) => {
     const value = event.currentTarget.dataset.copy;
+    if (event.currentTarget.closest(".site-nav")) closeNavigation();
     try {
       await navigator.clipboard.writeText(value);
       showToast(`已复制微信号：${value}`);

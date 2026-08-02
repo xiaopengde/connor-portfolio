@@ -20,7 +20,7 @@
   <meta name="twitter:description" content="企业级 Agent 实践 · 独立工具 · AI 产品研究">
   <meta name="twitter:image" content="https://xiaopengde.github.io/connor-portfolio/assets/social/og-portfolio.png">
   <link rel="icon" type="image/png" href="assets/social/favicon.png">
-  <link rel="stylesheet" href="styles.css?v=20260730-6">
+  <link rel="stylesheet" href="styles.css?v=20260802-2">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -53,6 +53,7 @@
       <a href="#demos">Demos</a>
       <a href="#writing">Writing</a>
       <button type="button" data-open-resume>简历</button>
+      <button class="nav-copy" type="button" data-copy="ConnorPax" aria-label="复制微信号 ConnorPax">复制微信</button>
       <a class="nav-cta" href="#contact">联系</a>
     </nav>
   </header>
@@ -327,41 +328,109 @@
       <header class="section-heading">
         <div>
           <p>03 / Writing & Research</p>
-          <h2 id="writing-title">个人技术博客与产品体验，<br>欢迎关注</h2>
+          <h2 id="writing-title">把产品判断写下来，<br>也把踩过的坑留下。</h2>
         </div>
+        <p class="writing-intro">从 Agent 工程、AI PPT 到模型与用户关系：这里收录我对 AI 产品实践的长期观察与复盘。</p>
       </header>
 
-      <div class="article-index">
-        <a href="https://mp.weixin.qq.com/s/A4EGoEOB9WLwlgHnM7XLtQ" target="_blank" rel="noopener noreferrer">
-          <span class="article-num">01</span>
-          <span class="article-meta">Industry Note · 已发布</span>
-          <strong>当 Agent 从 Demo 走向产品，Temporal 会是 AI 时代的“新基建”吗？</strong>
-          <p>当 Agent 进入生产，状态、重试和可追踪性会从基础设施层决定产品上限。</p>
-          <i aria-hidden="true">↗</i>
+      <div class="article-grid">
+        <a class="article-card article-card-featured" href="https://mp.weixin.qq.com/s/SPNhya18edDv-6eWC9dE3w" target="_blank" rel="noopener noreferrer">
+          <figure class="article-cover">
+            <img src="assets/writing/agent-harness.jpg" loading="lazy" decoding="async" width="1400" height="788" alt="由模块搭建成完整系统的 Agent Harness 概念图">
+            <figcaption>New / Agent Engineering</figcaption>
+          </figure>
+          <div class="article-card-body">
+            <div class="article-card-top">
+              <span class="article-num">01</span>
+              <span class="article-meta">Agent Engineering · 新发布</span>
+              <i aria-hidden="true">↗</i>
+            </div>
+            <strong>Agent Harness 建设中的苦涩教训</strong>
+            <p>一次从 Demo 走向生产的工程复盘：上下文、工具、状态与评测，远比一条漂亮的演示链路更难。</p>
+          </div>
         </a>
-        <a href="https://mp.weixin.qq.com/s/Dnqp-ifLMZCEuvFEh8oFwA" target="_blank" rel="noopener noreferrer">
-          <span class="article-num">02</span>
-          <span class="article-meta">Product Review · 已发布</span>
-          <strong>我们距离“PPT 自由”还有多远？AI PPT 软件 Gamma 简要体验</strong>
-          <p>AI PPT 的价值不只是生成页面，而是结构、事实与审美能否同时进入可控工作流。</p>
-          <i aria-hidden="true">↗</i>
+
+        <a class="article-card article-card-featured" href="https://mp.weixin.qq.com/s/O5GAHj_M0LVdK9u1ldXnBw" target="_blank" rel="noopener noreferrer">
+          <figure class="article-cover">
+            <img src="assets/writing/vscode-ai-ppt.jpg" loading="lazy" decoding="async" width="1400" height="788" alt="Visual Studio Code 蓝色品牌视觉">
+            <figcaption>New / Product Review</figcaption>
+          </figure>
+          <div class="article-card-body">
+            <div class="article-card-top">
+              <span class="article-num">02</span>
+              <span class="article-meta">Product Review · 新发布</span>
+              <i aria-hidden="true">↗</i>
+            </div>
+            <strong>为什么说微软大战代码（VS Code）可能是最好的 AI PPT 软件？</strong>
+            <p>当代码编辑器变成生成式画布，工作区、扩展生态与 Agent 能力正在重写 AI PPT 的产品形态。</p>
+          </div>
         </a>
-        <a href="https://mp.weixin.qq.com/s/5x8DyFQcbvgWYWcxrmkPew" target="_blank" rel="noopener noreferrer">
-          <span class="article-num">03</span>
-          <span class="article-meta">Product Culture · 已发布</span>
-          <strong>GPT-5 发布之后，GPT-4 用户们迎来了一场刻骨铭心的分手</strong>
-          <p>模型升级不只是能力事件，产品人格与用户情感连续性同样构成迁移成本。</p>
-          <i aria-hidden="true">↗</i>
+
+        <a class="article-card" href="https://mp.weixin.qq.com/s/A4EGoEOB9WLwlgHnM7XLtQ" target="_blank" rel="noopener noreferrer">
+          <figure class="article-cover">
+            <img src="assets/writing/temporal-infrastructure.jpg" loading="lazy" decoding="async" width="1400" height="600" alt="通向生产系统的发光自动步道">
+            <figcaption>Infrastructure</figcaption>
+          </figure>
+          <div class="article-card-body">
+            <div class="article-card-top">
+              <span class="article-num">03</span>
+              <span class="article-meta">Infrastructure · 已发布</span>
+              <i aria-hidden="true">↗</i>
+            </div>
+            <strong>当 Agent 从 Demo 走向产品，Temporal 会是 AI 时代的“新基建”吗？</strong>
+            <p>当 Agent 进入生产，状态、重试和可追踪性会从基础设施层决定产品上限。</p>
+          </div>
         </a>
-        <a href="https://mp.weixin.qq.com/s/Tbx3QtTA6S0gL-qLeSTLHg" target="_blank" rel="noopener noreferrer">
-          <span class="article-num">04</span>
-          <span class="article-meta">Experience Note · 已发布</span>
-          <strong>一次 Gemini 健康场景的个人体验记录</strong>
-          <p>健康场景放大了模型的陪伴价值，也放大了不确定性与责任边界。</p>
-          <i aria-hidden="true">↗</i>
+
+        <a class="article-card" href="https://mp.weixin.qq.com/s/Dnqp-ifLMZCEuvFEh8oFwA" target="_blank" rel="noopener noreferrer">
+          <figure class="article-cover">
+            <img src="assets/writing/gamma-ai-ppt.jpg" loading="lazy" decoding="async" width="1400" height="780" alt="Gamma AI 驱动演示与内容创作的产品概念图">
+            <figcaption>Product Review</figcaption>
+          </figure>
+          <div class="article-card-body">
+            <div class="article-card-top">
+              <span class="article-num">04</span>
+              <span class="article-meta">Product Review · 已发布</span>
+              <i aria-hidden="true">↗</i>
+            </div>
+            <strong>我们距离“PPT 自由”还有多远？AI PPT 软件 Gamma 简要体验</strong>
+            <p>AI PPT 的价值不只是生成页面，而是结构、事实与审美能否同时进入可控工作流。</p>
+          </div>
+        </a>
+
+        <a class="article-card" href="https://mp.weixin.qq.com/s/5x8DyFQcbvgWYWcxrmkPew" target="_blank" rel="noopener noreferrer">
+          <figure class="article-cover">
+            <img src="assets/writing/sam-altman.jpg" loading="lazy" decoding="async" width="1400" height="933" alt="Sam Altman 肖像">
+            <figcaption>Product Culture</figcaption>
+          </figure>
+          <div class="article-card-body">
+            <div class="article-card-top">
+              <span class="article-num">05</span>
+              <span class="article-meta">Product Culture · 已发布</span>
+              <i aria-hidden="true">↗</i>
+            </div>
+            <strong>GPT-5 发布之后，GPT-4 用户们迎来了一场刻骨铭心的分手</strong>
+            <p>模型升级不只是能力事件，产品人格与用户情感连续性同样构成迁移成本。</p>
+          </div>
+        </a>
+
+        <a class="article-card" href="https://mp.weixin.qq.com/s/Tbx3QtTA6S0gL-qLeSTLHg" target="_blank" rel="noopener noreferrer">
+          <figure class="article-cover">
+            <img src="assets/writing/gemini-health.jpg" loading="lazy" decoding="async" width="1400" height="782" alt="Gemini 在健康场景中连接药物和体温信息的概念图">
+            <figcaption>Experience Note</figcaption>
+          </figure>
+          <div class="article-card-body">
+            <div class="article-card-top">
+              <span class="article-num">06</span>
+              <span class="article-meta">Experience Note · 已发布</span>
+              <i aria-hidden="true">↗</i>
+            </div>
+            <strong>一次 Gemini 健康场景的个人体验记录</strong>
+            <p>健康场景放大了模型的陪伴价值，也放大了不确定性与责任边界。</p>
+          </div>
         </a>
       </div>
-      <p class="article-note">公众号页面受平台访问限制，发布日期暂不编造；待提供后可补入正式时间。</p>
+      <p class="article-note">全部文章发布于微信公众号，点击卡片即可阅读全文。</p>
     </section>
 
     <section class="contact" id="contact" aria-labelledby="contact-title">
@@ -377,8 +446,8 @@
             <button type="button" data-copy="ConnorPax">复制微信号</button>
             <button type="button" data-open-resume>再次查看简历</button>
           </div>
-          <details class="wechat-details">
-            <summary>显示微信二维码</summary>
+          <details class="wechat-details" open>
+            <summary>微信二维码</summary>
             <img src="assets/contact/wechat-qr.jpg" loading="lazy" width="1268" height="1729" alt="ConnorPax 的微信二维码">
           </details>
         </div>
